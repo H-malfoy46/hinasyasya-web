@@ -1,0 +1,23 @@
+/* ヒナ写シャッ! の案内ページ。色はアプリ（lib/theme/app_colors.dart）に合わせる。 */
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: #edf4fd;
+  color: #3d4577;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+header { padding: 14px 16px 8px; text-align: center; font-weight: 700; font-size: 17px; }
+main { max-width: 560px; margin: 0 auto; padding: 0 16px 48px; }
+.card { background: #fff; border-radius: 14px; padding: 16px; margin: 12px 0; box-shadow: 0 1px 2px rgba(61, 69, 119, .06); }
+.muted { color: #6b74a8; font-size: 13px; }
+.center { text-align: center; }
+.btn {
+  display: block; width: 100%; margin: 8px 0; padding: 12px; border-radius: 999px;
+  background: #52b8ec; color: #fff; text-align: center; text-decoration: none; font-size: 15px; font-weight: 700;
+}
+.btn.secondary { background: #e6f1fc; color: #3d4577; }
+[hidden] { display: none !important; }
+footer { text-align: center; color: #6b74a8; font-size: 12px; padding: 24px 16px; }
+footer a { color: inherit; }
